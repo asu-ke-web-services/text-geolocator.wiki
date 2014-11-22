@@ -1,4 +1,4 @@
-In order to follow these steps make sure that you have pulled the latest commits.
+Before following these steps make sure that you have pulled the latest commits.
 
 1. Make sure the the docker containers are running `sudo fig up -d`
 2. Install the postgresql client `sudo apt-get install postgresql-client-9.3`
