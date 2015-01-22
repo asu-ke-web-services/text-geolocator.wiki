@@ -1,4 +1,4 @@
-# text-geolocator wiki!
+# Text Geolocator Wiki
 
 ### Bloom Filter in Python
 [Bloom Filters Fast and Simple](http://maciejczyzewski.me/2014/10/18/bloom-filters-fast-and-simple.html)
@@ -7,3 +7,7 @@
 [Stanford NER home page and documentation](http://nlp.stanford.edu/software/CRF-NER.shtml)
 
 [Okay tutorial on setting up and using Stanford NER](http://textminingonline.com/how-to-use-stanford-named-entity-recognizer-ner-in-python-nltk-and-other-programming-languages)
+
+## Meetings
+
+- [2015-22-01](2015-22-01)
