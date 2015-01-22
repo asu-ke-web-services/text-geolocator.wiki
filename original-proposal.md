@@ -24,11 +24,11 @@ While working on this project, students will learn Natural Language Processing w
 * Web Interface
 * Improved Version of Algorithm (with probabilities and deeper discovery abilities)
 * Heatmap display output
-* Search inferface on top of heatmap display to find documents related to locations
+* Search interface on top of heatmap display to find documents related to locations
 
 ## Required Background
 
-Web technologies, daabases, any Linux distribution, interest in Natural Language Processing
+Web technologies, databases, any Linux distribution, interest in Natural Language Processing
 
 ## Required Agreements
 
