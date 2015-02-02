@@ -1,15 +1,15 @@
 # Text Geolocator Wiki
 
-[Original Proposal](original-proposal)
-[First Semester Team Documents](first-semester-team-documents)
+- [Original Proposal](original-proposal)
+- [First Semester Team Documents](first-semester-team-documents)
 
 ### Bloom Filter in Python
-[Bloom Filters Fast and Simple](http://maciejczyzewski.me/2014/10/18/bloom-filters-fast-and-simple.html)
+- [Bloom Filters Fast and Simple](http://maciejczyzewski.me/2014/10/18/bloom-filters-fast-and-simple.html)
 
 ### Stanford Named Entity Recognizer (NER)
-[Stanford NER home page and documentation](http://nlp.stanford.edu/software/CRF-NER.shtml)
+- [Stanford NER home page and documentation](http://nlp.stanford.edu/software/CRF-NER.shtml)
 
-[Okay tutorial on setting up and using Stanford NER](http://textminingonline.com/how-to-use-stanford-named-entity-recognizer-ner-in-python-nltk-and-other-programming-languages)
+- [Okay tutorial on setting up and using Stanford NER](http://textminingonline.com/how-to-use-stanford-named-entity-recognizer-ner-in-python-nltk-and-other-programming-languages)
 
 ## Meetings
 
