@@ -8,5 +8,6 @@ Before following these steps make sure that you have pulled the latest commits.
 6. You should now be presented with the following prompt: `postgres=#`. Create the app database `CREATE DATABASE app TEMPLATE template_postgis;`
 7. Quit the database client: `\q`
 8. Now get your database up to date with the correct schema. `sudo fig run web python geolocator/run.py db upgrade`
-9. Now run the database import script to get all location data. `cd db/data_imports && sh getsources.sh`
-10. Once the process is done running, the data should be imported to the app table and ready for use.
+9. Make sure that you have the shell tool cUrl installed so that the sources can be downloaded. `sudo apt-get install curl`
+10. Now run the database import script to get all location data. `cd db/imports && sh getsources.sh`
+11. Once the process is done running, the data should be imported to the app table and ready for use.
