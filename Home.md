@@ -2,6 +2,7 @@
 
 - [Original Proposal](original-proposal)
 - [First Semester Team Documents](first-semester-team-documents)
+- [Documentation](documentation)
 
 ### Bloom Filter in Python
 - [Bloom Filters Fast and Simple](http://maciejczyzewski.me/2014/10/18/bloom-filters-fast-and-simple.html)
