@@ -1,36 +1,34 @@
-**Heat Map User Wiki**
+# **Heat Map User Wiki**
 
 The heat map implementation is using google maps therefore most of the features used in google maps are used in our heat map.
 
-Interface Options
+## Interface Options
 
-Top right
+### Top right
 
 Sign in to Google
 
-Bottom right corner
+### Bottom right corner
 
 Zoom options
 Plus box - zoom in
 Minus box - zoom out
 Little orange person - drag out on to a blue highlighted street for street view
 
-Bottom left corner
-
+### Bottom left corner
 Switch view - between terrain and satellite view by clicking once
 
-Top left
-
+### Top left-
 No interface options
 
-Heat map points 
+## Other options
+Heat map points
+Display an ID number and Location
 
-Have an ID number and Location
-
-Drag map
+### Drag map
 
 Click and hold any place on map and user can drag it around to see different sections
 
-**Heat Map Developer Wiki**
+# **Heat Map Developer Wiki**
 
 (to be cont)
