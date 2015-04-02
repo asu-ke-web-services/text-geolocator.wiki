@@ -9,7 +9,7 @@ Sign in to Google
 
 ### Bottom Right Corner
 
-__Zoom Options
+Zoom Options
 
 * Plus box - zoom in
 * Minus box - zoom out
