@@ -1,6 +1,6 @@
-Heat Map Wiki Page
+_**Heat Map Wiki Page**_
 
-User Wiki
+**User Wiki**
 
 The heat map implementation is using google maps therefore most of the features used in google maps are used in our heat map.
 
@@ -27,6 +27,6 @@ Have an ID number and Location
 Drag map
 Click and hold any place on map and user can drag it around to see different sections
 
-Developer Wiki
+**Developer Wiki**
 
 (to be cont)
