@@ -10,9 +10,10 @@ Sign in to Google
 ### Bottom Right Corner
 
 ### Zoom Options
-Plus box - zoom in
-Minus box - zoom out
-Little orange person - drag out on to a blue highlighted street for street view
+
+* Plus box - zoom in
+* Minus box - zoom out
+* Little orange person - drag out on to a blue highlighted street for street view
 
 ### Bottom Left Corner
 Switch view - between terrain and satellite view by clicking once
