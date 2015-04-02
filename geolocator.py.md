@@ -4,6 +4,8 @@ This page covers the file _geolocator.py_ and the classes and operations within 
 
 For more information on the specifics of how weighting is done in this application, please visit the Weights wiki page.
 
+## Overview
+
 Much of the nitty gritty details on how this file performs its task can be found in the developer's guide. The following is a brief, high-level overview:
 
 1. The server gives a Geolocator instance a list of tagged Locations
@@ -14,6 +16,10 @@ Much of the nitty gritty details on how this file performs its task can be found
 6. All locations in the container are then given to the GeoJSONer which builds a geojson object.
 7. The geojson object is then returned to the server.
 
-* A LocationWrap is a wrapper around the Location object from models.py. It is used to extend a Location's functionality by giving it attributes for weights and admin names.
-** A LocationHits object is container for a list of LocationWrap objects.
-*** A LocationHitsContainer object is a container for a list of LocationHits objects.
+### Footnotes
+
+\* A LocationWrap is a wrapper around the Location object from models.py. It is used to extend a Location's functionality by giving it attributes for weights and admin names.
+
+\*\* A LocationHits object is container for a list of LocationWrap objects.
+
+\*\*\* A LocationHitsContainer object is a container for a list of LocationHits objects.
