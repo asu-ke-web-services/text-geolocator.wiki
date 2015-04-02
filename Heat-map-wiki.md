@@ -6,9 +6,6 @@ The heat map implementation is using google maps therefore most of the features 
 
 Interface Options
 
-Top left
-No interface options
-
 Top right
 Sign in to Google
 
@@ -20,6 +17,9 @@ Little orange person - drag out on to a blue highlighted street for street view
 
 Bottom left corner
 Switch view - between terrain and satellite view by clicking once
+
+Top left
+No interface options
 
 Heat map points 
 Have an ID number and Location
