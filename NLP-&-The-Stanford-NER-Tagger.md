@@ -1,4 +1,4 @@
-# NLP
+# NLP & The Stanford NER Tagger
 
 ## Python NLTK
 
