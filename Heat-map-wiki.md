@@ -1,6 +1,6 @@
 # **Heat Map User Wiki**
 
-The heat map implementation is using google maps therefore most of the features used in google maps are used in our heat map.
+The heat map implementation is done by using google maps api, therefore most of the features used in google maps are used in our heat map.
 
 ## Interface Options
 
@@ -30,4 +30,6 @@ Click and hold any place on map and user can drag it around to see different sec
 
 # **Heat Map Developer Wiki**
 
-(to be cont)
+As stated above this project was done using google heat maps api for developer information on this please go to the following web address. 
+
+https://developers.google.com/maps/documentation/javascript/examples/layer-heatmap
