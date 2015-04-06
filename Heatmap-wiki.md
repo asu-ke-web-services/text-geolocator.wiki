@@ -1,6 +1,6 @@
 # **Heatmap User Wiki**
 
-The heat map implementation is done by using google maps API, therefore most of the features used in google maps are used in our heatmap.
+The heatmap implementation is done by using google maps API, therefore most of the features used in google maps are used in our heat map. The way google gets our information to generate a heatmap is our app generates a geojson we then push this geojson to google to generate the heatmap for the user. 
 
 ## Interface Options
 
@@ -35,4 +35,3 @@ As stated above this project was done using google heatmaps API for developer in
 https://developers.google.com/maps/documentation/javascript/examples/layer-heatmap
 
 Three main things we use within the google heat map API is info windows, heatmap layer, and data layer(circles).
-
